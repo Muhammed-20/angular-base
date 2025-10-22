@@ -4,10 +4,10 @@ import { FormControl, FormGroup, Validators } from "@angular/forms";
 import { CommonModule } from "@angular/common";
 import { MatInputComponent } from "@shared/components/material/inputs/mat-input.component";
 import { SharedFormsModule } from "@shared/modules/forms.module";
-import { AuthService } from "@auth/domain/auth.service";
-import { AuthFormComponent } from "@auth/presentation/components/auth-form.component";
 import { MatCardComponent } from "@shared/components/material/card/mat-card.component";
 import { MatRaisedBtnComponent } from "@shared/components/material/buttons/mat-raised-btn.component";
+import { AuthFormComponent } from "@auth/presentation/components/auth-form.component";
+import { AuthService } from "@auth/domain/auth.service";
 
 @Component({
   selector: "app-login",

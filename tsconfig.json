@@ -26,7 +26,7 @@
     /* === Yollar ve Alias Ayarları === */
     "baseUrl": "./",                          // Proje kök yolu
     "paths": {
-      "@auth/*": ["src/app/features/auth/*"],
+      "@auth/*": ["src/app/core/auth/*"],
       "@shared/*": ["src/app/shared/*"]
     },
 
