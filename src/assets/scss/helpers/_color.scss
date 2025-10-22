@@ -1,0 +1,89 @@
+@use "sass:meta";
+
+@mixin syntax-colors($args...) {
+  @each $name, $color in meta.keywords($args) {
+    .bg-#{$name} {
+      background-color: $color !important;
+    }
+
+    .text-#{$name} {
+      color: $color !important;
+    }
+  }
+}
+
+@include syntax-colors(
+  $primary: $primary,
+  $accent: $accent,
+  $success: $success,
+  $warning: $warning,
+  $error: $error,
+  $white: $white,
+  $light: $light,
+  $muted: $muted,
+  $running: $running,
+  $starting: $starting,
+  $stopped: $stopped,
+  $stopping: $stopping,
+  $pending: $pending,
+  $empty: $empty,
+  $failed: $failed,
+  $canceled: $canceled,
+  $canceling: $canceling,
+  $deleted: $deleted,
+  $deleting: $deleting,
+  $critical: $critical,
+  $activity: $activity,
+  $sonarcubea: $sonarcubea,
+  $sonarcubeb: $sonarcubeb,
+  $sonarcubec: $sonarcubec,
+  $sonarcubed: $sonarcubed,
+  $sonarcubee: $sonarcubee,
+  $dark: $dark,
+  $dark-200: $dark-200,
+  $gray-100: $gray-100,
+  $light-error: $light-error,
+  $light-accent: $light-accent,
+  $light-success: $light-success,
+  $light-warning: $light-warning,
+  $light-primary: $light-primary,
+
+  $light-running: $light-running,
+  $light-starting: $light-starting,
+  $light-stopped: $light-stopped,
+  $light-stopping: $light-stopping,
+  $light-pending: $light-pending,
+  $light-empty: $light-empty,
+  $light-failed: $light-failed,
+  $light-canceled: $light-canceled,
+  $light-canceling: $light-canceling,
+  $light-deleted: $light-deleted,
+  $light-deleting: $light-deleting,
+  $light-critical: $light-critical,
+  $light-sonarcubea: $light-sonarcubea,
+  $light-sonarcubeb: $light-sonarcubeb,
+  $light-sonarcubec: $light-sonarcubec,
+  $light-sonarcubed: $light-sonarcubed,
+  $light-sonarcubee: $light-sonarcubee,
+
+  // Invite Sent Status
+  $light-accepted: $light-accepted,
+  $accepted: $accepted,
+  $light-rejected: $light-rejected,
+  $rejected: $rejected,
+  $light-declined: $light-declined,
+  $declined: $declined,
+  $light-expired: $light-expired,
+  $expired: $expired,
+  $light-: $light-
+);
+
+.fill-warning svg {
+  fill: $warning;
+  color: $warning;
+}
+
+.fill-light svg {
+  fill: $light;
+  color: $light;
+}

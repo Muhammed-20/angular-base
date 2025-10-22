@@ -1,0 +1,12 @@
+.modal-spinner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+
+.spinner {
+  position: relative !important;
+  ::ng-deep.mdc-circular-progress__indeterminate-circle-graphic {
+    stroke: white !important;
+  }
+}

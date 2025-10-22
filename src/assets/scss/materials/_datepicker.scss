@@ -1,0 +1,15 @@
+.datepicker-input {
+  .mat-mdc-input-element:disabled {
+    color: rgba(0, 0, 0, 0.87) !important;
+  }
+
+  .datepicker-overlay {
+    position: absolute;
+    top: -9px;
+    bottom: 0px;
+    left: -12px;
+    right: -52px;
+    background: transparent;
+    cursor: pointer;
+  }
+}

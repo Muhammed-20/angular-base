@@ -1,0 +1,153 @@
+@use "@angular/material" as mat;
+@include mat.core();
+
+@import "variables";
+@import "layouts/transitions";
+@import "helpers/color";
+@import "helpers/icon-size";
+
+//Theme colors
+
+@import "themecolors/default_theme";
+@include mat.all-component-themes($bluetheme);
+
+.dark-theme {
+  @include mat.all-component-colors($darkbluetheme);
+}
+
+// .dark-theme .aqua_theme {
+//   @include mat.all-component-colors($darkaquatheme);
+// }
+
+.orange_theme {
+  @import "themecolors/orange_theme";
+  @include mat.all-component-colors($orangetheme);
+}
+
+.aqua_theme {
+  @import "themecolors/aqua_theme";
+  @include mat.all-component-colors($aquatheme);
+}
+
+.purple_theme {
+  @import "themecolors/purple_theme";
+  @include mat.all-component-colors($purpletheme);
+}
+
+.green_theme {
+  @import "themecolors/green_theme";
+  @include mat.all-component-colors($greentheme);
+}
+
+.cyan_theme {
+  @import "themecolors/cyan_theme";
+  @include mat.all-component-colors($cyantheme);
+}
+
+//container layout
+@import "fonts";
+@import "overrides/materialoverrides";
+@import "dark/dark";
+@import "container";
+@import "layouts/layouts";
+@import "grid/grid";
+@import "helpers/custom-flex";
+@import "helpers/index";
+
+// apps
+@import "apps/calendar";
+
+// pages
+@import "pages/dashboard";
+@import "pages/auth";
+@import "pages/landingpage";
+
+// Materials
+@import "materials/snackbar";
+@import "materials/tooltip";
+@import "materials/datepicker";
+@import "materials/intltelinput";
+@import "materials/progressbar";
+
+// RTL Theme
+@import "rtl/rtl";
+.organizations .mdc-button__label {
+  width: 100%;
+}
+
+.detail-content {
+  margin-top: 30px;
+}
+
+.mat-mdc-tab-body-content {
+  overflow: hidden !important;
+}
+
+.border-passive {
+  border: 3px solid #fc6b96 !important;
+  box-shadow: 0px 0px 10px 8px rgba(252, 107, 150, 0.231372549) !important;
+}
+
+.border-active {
+  border: 3px solid #53cf83 !important;
+  box-shadow: 0px 0px 10px 8px rgba(83, 207, 131, 0.231372549) !important;
+}
+
+.border-pending {
+  border: 3px solid #d7a81a !important;
+  box-shadow: 0px 0px 10px 8px rgba(215, 168, 26, 0.231372549) !important;
+}
+
+.reponame.mat-mdc-menu-panel {
+  width: 200px !important;
+}
+
+.btn-clipboard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  border: 1px solid #666666;
+  border-radius: 4px;
+  padding: 6px;
+  cursor: pointer;
+  transition: all 200ms ease-out;
+}
+
+.btn-clipboard:active,
+.btn-clipboard:hover {
+  border-color: #888888;
+}
+
+.btn-clipboard:active {
+  background-color: #3e3e3e;
+  transform: scale(0.95);
+}
+
+.tooltip-container {
+  position: relative;
+  display: inline-block;
+}
+
+.tooltip-text {
+  visibility: hidden;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  border-radius: 4px;
+  padding: 4px 8px;
+  position: absolute;
+  z-index: 1;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+  white-space: nowrap;
+  transition: opacity 0.3s;
+  opacity: 0;
+}
+
+.tooltip-container:hover .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+}

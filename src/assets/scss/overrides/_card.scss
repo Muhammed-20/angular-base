@@ -1,0 +1,107 @@
+// card
+.mat-mdc-card {
+  margin-bottom: 16px;
+  //border-radius: $border-radius;
+}
+.mat-mdc-card-header {
+  padding: 16px 16px 0;
+}
+
+.mat-mdc-card-content {
+  padding: 0 16px;
+}
+
+.mat-mdc-card {
+  background-color: $cardbg;
+  > .mat-mdc-card-content {
+    padding: 16px;
+  }
+}
+
+.cardWithShadow,
+.mat-expansion-panel {
+  box-shadow: $cardshadow !important;
+}
+
+.mat-mdc-card-title {
+  line-height: 1.6rem;
+  margin-bottom: 8px;
+}
+
+.mat-mdc-card-subtitle {
+  color: $bodyColor;
+}
+
+.mdc-card__actions {
+  padding: 16px;
+}
+
+.theme-card.mat-mdc-card {
+  .mat-mdc-card-header {
+    padding: 16px 16px;
+  }
+  .mat-mdc-card-content {
+    padding: 16px;
+  }
+}
+
+.card-hover {
+  transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  &:hover {
+    scale: 1.01;
+    transition: all 0.1s ease-in 0s;
+  }
+}
+
+// chip
+html .mat-mdc-chip {
+  height: 20px;
+  font-size: 16px;
+  background-color: $light;
+}
+
+.cardBorder {
+  .mdc-card,
+  .mat-expansion-panel {
+    box-shadow: none !important;
+    border: 1px solid $borderColor !important;
+    &.shadow-none {
+      border: 0 !important;
+    }
+  }
+}
+
+.mat-mdc-progress-bar {
+  border-radius: 6px;
+}
+
+.card-loader {
+  position: fixed;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(31, 42, 60, 0.3);
+  width: 100%;
+  z-index: 10;
+  height: 100%;
+}
+
+.modal-loading {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(31, 42, 60, 0.5);
+  width: 100%;
+  z-index: 10;
+}
+
+.spinner {
+  ::ng-deep.mdc-circular-progress__indeterminate-circle-graphic {
+    stroke: white !important;
+  }
+}

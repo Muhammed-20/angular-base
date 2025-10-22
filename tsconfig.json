@@ -3,32 +3,46 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
-    "strict": true,
-    "noImplicitOverride": true,
-    "noPropertyAccessFromIndexSignature": true,
-    "noImplicitReturns": true,
-    "noFallthroughCasesInSwitch": true,
-    "skipLibCheck": true,
-    "isolatedModules": true,
-    "experimentalDecorators": true,
-    "importHelpers": true,
-    "target": "ES2022",
-    "module": "preserve"
+    /* === Temel Ayarlar === */
+    "target": "ES2022",                      // Derleme sonrası kodun çalışacağı JS versiyonu
+    "module": "ESNext",                      // Hangi modül sistemini kullanacağı (ESNext modern tarayıcılar için)
+    "lib": ["ES2022", "DOM"],                 // Kullanılacak API kütüphaneleri (tarayıcı + modern JS)
+
+    /* === Sıkı Tür Denetimi === */
+    "strict": true,                          // Tüm strict mod özelliklerini topluca açar
+    "noImplicitAny": true,                   // Türü belirtilmemiş değişkenlere izin vermez
+    "strictNullChecks": true,                // null/undefined hatalarını engeller
+    "noImplicitReturns": true,               // Fonksiyon her durumda bir değer döndürmek zorunda
+    "noFallthroughCasesInSwitch": true,      // Switch case düşmesini engeller
+    "noUnusedLocals": true,                  // Kullanılmayan değişkenleri uyarır
+    "noUnusedParameters": true,              // Kullanılmayan parametreleri uyarır
+
+    /* === Performans ve Modül Ayarları === */
+    "moduleResolution": "node",              // Node.js benzeri modül çözümleme
+    "esModuleInterop": true,                 // CommonJS ve ES Module uyumu
+    "importHelpers": true,                   // Tekrarlanan yardımcı kodları ts-helpers'a taşır
+    "skipLibCheck": true,                    // node_modules içindeki .d.ts dosyalarını kontrol etmez
+
+    /* === Yollar ve Alias Ayarları === */
+    "baseUrl": "./",                          // Proje kök yolu
+    "paths": {
+      "@auth/*": ["src/app/features/auth/*"],
+      "@shared/*": ["src/app/shared/*"]
+    },
+
+    /* === Çıktı Ayarları === */
+    "outDir": "./dist/out-tsc",               // Derleme çıktısı nereye yazılacak
+    "sourceMap": true,                        // Hata ayıklama için kaynak haritaları
+    "declaration": false,                     // .d.ts tip dosyaları oluşturma
+    "removeComments": false                   // Yorumları kaldırma
   },
   "angularCompilerOptions": {
-    "enableI18nLegacyMessageIdFormat": false,
-    "strictInjectionParameters": true,
-    "strictInputAccessModifiers": true,
-    "typeCheckHostBindings": true,
-    "strictTemplates": true
+    "strictTemplates": true,                  // Template tür denetimi
+    "strictInjectionParameters": true,        // Dependency injection hatalarını denetle
+    "enableI18nLegacyMessageIdFormat": false, // Eski i18n formatını kapat
+    "strictInputAccessModifiers": true,       // @Input değişkenleri için tür denetimi
+    "typeCheckHostBindings": true             // Host binding tür denetimi
   },
-  "files": [],
-  "references": [
-    {
-      "path": "./tsconfig.app.json"
-    },
-    {
-      "path": "./tsconfig.spec.json"
-    }
-  ]
+  "include": ["src/**/*.ts"],                  // Derlenecek dosyalar
+  "exclude": ["node_modules", "dist"]          // Hariç tutulacak klasörler
 }

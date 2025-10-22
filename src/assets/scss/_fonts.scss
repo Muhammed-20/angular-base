@@ -1,0 +1,29 @@
+@mixin manrope($weight, $fontName) {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: $weight;
+  src: url("../fonts/manrope/manrope-" + $fontName + ".woff") format("woff");
+}
+
+@font-face {
+  @include manrope(300, "extralight");
+}
+@font-face {
+  @include manrope(400, "light");
+}
+@font-face {
+  @include manrope(500, "regular");
+}
+@font-face {
+  @include manrope(600, "medium");
+}
+@font-face {
+  @include manrope(700, "semibold");
+}
+@font-face {
+  @include manrope(800, "bold");
+}
+
+@font-face {
+  @include manrope(900, "extrabold");
+}

@@ -27,7 +27,8 @@
               }
             ],
             "styles": [
-              "src/styles.scss"
+              "src/styles.scss",
+              "src/assets/scss/style.scss"
             ]
           },
           "configurations": {
@@ -81,11 +82,15 @@
               }
             ],
             "styles": [
-              "src/styles.scss"
+              "src/styles.scss",
+              "src/assets/scss/style.scss"
             ]
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "2780a608-2b4b-4ea9-ac47-b4ff033f6d23"
   }
 }
