@@ -1,3 +1,6 @@
+@use "../variables" as *;
+@use "../helpers/color" as *;
+
 .mdc-checkbox__background {
   border: 1.25px solid $bordercheckboxColor !important;
   width: 19px;

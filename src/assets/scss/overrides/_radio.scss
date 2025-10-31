@@ -1,3 +1,5 @@
+@use "../variables" as *; // $bordercheckboxColor buradan gelecek
+@use "../helpers/color" as *; // diğer renk değişkenleri için
 .mdc-radio__outer-circle {
   border-width: 1.25px;
 }

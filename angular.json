@@ -20,12 +20,7 @@
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
-            "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
-            ],
+            "assets": ["src/assets","src/favicon.ico"],
             "styles": [
               "src/styles.scss",
               "src/assets/scss/style.scss"
@@ -92,5 +87,31 @@
   },
   "cli": {
     "analytics": "2780a608-2b4b-4ea9-ac47-b4ff033f6d23"
+  },
+  "schematics": {
+  "@schematics/angular:component": {
+    "type": "component"
+  },
+  "@schematics/angular:directive": {
+    "type": "directive"
+  },
+  "@schematics/angular:service": {
+    "type": "service"
+  },
+  "@schematics/angular:guard": {
+    "typeSeparator": "."
+  },
+  "@schematics/angular:interceptor": {
+    "typeSeparator": "."
+  },
+  "@schematics/angular:module": {
+    "typeSeparator": "."
+  },
+  "@schematics/angular:pipe": {
+    "typeSeparator": "."
+  },
+  "@schematics/angular:resolver": {
+    "typeSeparator": "."
   }
+}
 }

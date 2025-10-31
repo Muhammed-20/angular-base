@@ -1,5 +1,6 @@
 @use "sass:meta";
-
+@use "../variables" as *; // $darktextBody ve diğer değişkenler için
+@use "../helpers/color" as *; // gerekirse renk fonksiyonları
 .dark-theme {
   $textPrimary: rgba(255, 255, 255, 0.85);
   $textSecondary: rgba(255, 255, 255, 0.6);
@@ -393,51 +394,6 @@
     color: $darkthemecolorlightstarting !important;
   }
 
-  .bg-light- {
-  }
-
-  // Sonarcube
-
-  .bg-light-sonarcubea {
-    background-color: $darkthemelightsonarcubea !important;
-  }
-
-  .text-sonarcubea {
-    color: $darkthemecolorlightsonarcubea !important;
-  }
-
-  .bg-light-sonarcubeb {
-    background-color: $darkthemelightsonarcubeb !important;
-  }
-
-  .text-sonarcubeb {
-    color: $darkthemecolorlightsonarcubeb !important;
-  }
-
-  .bg-light-sonarcubec {
-    background-color: $darkthemelightsonarcubec !important;
-  }
-
-  .text-sonarcubec {
-    color: $darkthemecolorlightsonarcubec !important;
-  }
-
-  .bg-light-sonarcubed {
-    background-color: $darkthemelightsonarcubed !important;
-  }
-
-  .text-sonarcubed {
-    color: $darkthemecolorlightsonarcubed !important;
-  }
-
-  .bg-light-sonarcubee {
-    background-color: $darkthemelightsonarcubee !important;
-  }
-
-  .text-sonarcubee {
-    color: $darkthemecolorlightsonarcubee !important;
-  }
-
   // Invite sent status
 
   .bg-light-accepted {
@@ -577,6 +533,9 @@
   .scroll {
     scrollbar-width: thin;
     scrollbar-color: #888 #f1f1f1;
+  }
+  .branding-container {
+    background-color: $darktoolbar;
   }
 }
 

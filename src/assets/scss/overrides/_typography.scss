@@ -1,3 +1,6 @@
+@use "../variables" as *; // $textPrimary, $toolbar, vb.
+@use "@angular/material" as mat; // mat.m2-define-typography-config fonksiyonları için
+@use "../helpers/color" as *;
 .mat-headline-5,
 .mat-headline-6,
 .mat-subtitle-1 {

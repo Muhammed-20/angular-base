@@ -1,6 +1,8 @@
 import { Injectable } from "@angular/core";
 import { HttpClient } from "@angular/common/http";
 import { Observable } from "rxjs";
+import { User } from "../domain/entities/user.entities";
+import { AuthResponse } from "@auth/presentation/models/auth.model";
 
 @Injectable({ providedIn: "root" })
 export class AuthApi {
@@ -8,19 +10,33 @@ export class AuthApi {
 
   constructor(private http: HttpClient) {}
 
-  login(credentials: { email: string; password: string }): Observable<any> {
-    return this.http.post(`${this.baseUrl}/login`, credentials);
+  public login(credentials: {
+    email: string;
+    password: string;
+  }): Observable<AuthResponse> {
+    return this.http.post<AuthResponse>(`${this.baseUrl}/login`, credentials);
   }
 
-  register(data: {
+  public register(data: {
     name: string;
     email: string;
     password: string;
-  }): Observable<any> {
-    return this.http.post(`${this.baseUrl}/register`, data);
+  }): Observable<AuthResponse> {
+    return this.http.post<AuthResponse>(`${this.baseUrl}/register`, data);
   }
 
-  getCurrentUser(): Observable<any> {
-    return this.http.get(`${this.baseUrl}/me`);
+  public logout(): Observable<any> {
+    return this.http.post(`${this.baseUrl}/logout`, {});
+  }
+
+  public getCurrentUser(): Observable<User> {
+    return this.http.get<User>(`${this.baseUrl}/me`);
+  }
+
+  public refreshAccessToken(): Observable<{ accessToken: string }> {
+    return this.http.post<{ accessToken: string }>(
+      `${this.baseUrl}/refresh`,
+      {},
+    );
   }
 }

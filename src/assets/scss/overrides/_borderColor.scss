@@ -1,3 +1,5 @@
+@use "../variables" as *; // $dark-200 ve diğer değişkenler için
+@use "../helpers/color" as *;
 // theme
 .mat-drawer-side {
   border-right: 1px solid $borderColor;

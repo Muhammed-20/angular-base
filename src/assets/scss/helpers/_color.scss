@@ -1,5 +1,5 @@
 @use "sass:meta";
-
+@use "../variables" as *;
 @mixin syntax-colors($args...) {
   @each $name, $color in meta.keywords($args) {
     .bg-#{$name} {
@@ -34,11 +34,6 @@
   $deleting: $deleting,
   $critical: $critical,
   $activity: $activity,
-  $sonarcubea: $sonarcubea,
-  $sonarcubeb: $sonarcubeb,
-  $sonarcubec: $sonarcubec,
-  $sonarcubed: $sonarcubed,
-  $sonarcubee: $sonarcubee,
   $dark: $dark,
   $dark-200: $dark-200,
   $gray-100: $gray-100,
@@ -60,11 +55,6 @@
   $light-deleted: $light-deleted,
   $light-deleting: $light-deleting,
   $light-critical: $light-critical,
-  $light-sonarcubea: $light-sonarcubea,
-  $light-sonarcubeb: $light-sonarcubeb,
-  $light-sonarcubec: $light-sonarcubec,
-  $light-sonarcubed: $light-sonarcubed,
-  $light-sonarcubee: $light-sonarcubee,
 
   // Invite Sent Status
   $light-accepted: $light-accepted,

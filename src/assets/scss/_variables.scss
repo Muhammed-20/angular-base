@@ -1,4 +1,4 @@
-@import "../scss/_fonts.scss";
+@use "../scss/_fonts" as *;
 
 // font
 $font-family: "Manrope", sans-serif;
@@ -12,10 +12,10 @@ $cardshadow: 0px 2px 4px -1px rgba(175, 182, 201, 0.2);
 $hoverBgColor: #f6f9fc;
 
 // Dark color variable
-$darksidebarbg: #1a2537;
-$darkbackground: #1f2a3d;
+$darksidebarbg: #252630;
+$darkbackground: #17181e;
 $darkcardbg: #1a2537;
-$darktoolbar: #1a2537;
+$darktoolbar: #252630;
 $darkcardshadow:
   rgba(145, 158, 171, 0.3) 0px 0px 2px 0px,
   rgba(145, 158, 171, 0.02) 0px 12px 24px -4px;
@@ -64,18 +64,6 @@ $darkthemecolorlightdeleting: #ff6692;
 $darkthemelightcritical: #e0225942;
 $darkthemecolorlightcritical: #e02259;
 
-// Sonarcube
-$darkthemelightsonarcubea: #1f3a2e;
-$darkthemecolorlightsonarcubea: #27ef96;
-$darkthemelightsonarcubeb: #1f3344;
-$darkthemecolorlightsonarcubeb: #5daeff;
-$darkthemelightsonarcubec: #3e3a1f;
-$darkthemecolorlightsonarcubec: #ffd666;
-$darkthemelightsonarcubed: #442c1f;
-$darkthemecolorlightsonarcubed: #ff9f50;
-$darkthemelightsonarcubee: #441f1f;
-$darkthemecolorlightsonarcubee: #ff6b6b;
-
 $darktextPrimary: rgba(255, 255, 255, 0.85);
 $darktextBody: rgba(255, 255, 255, 0.6);
 
@@ -101,7 +89,7 @@ $expired: #555a60;
 // Sidenav
 $sidenav-desktop: 260px !default;
 $sidenav-mini: 80px !default;
-$header-height: 70px !default;
+$header-height: 50px !default;
 
 //BorderColor
 $borderColor: #e0e6eb;
@@ -169,23 +157,6 @@ $activity: #635bff;
 
 $light-critical: rgb(255 179 201 / 54%);
 $critical: #fc5988;
-
-// Sonarcube
-
-$light-sonarcubea: #e8f8f5;
-$sonarcubea: #117a65;
-
-$light-sonarcubeb: #eaf2f8;
-$sonarcubeb: #21618c;
-
-$light-sonarcubec: #fef9e7;
-$sonarcubec: #b7950b;
-
-$light-sonarcubed: #fbeee6;
-$sonarcubed: #ca6f1e;
-
-$light-sonarcubee: #fdedec;
-$sonarcubee: #c0392b;
 
 $light-: #f4f7fb;
 

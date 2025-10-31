@@ -16,6 +16,7 @@
     "noFallthroughCasesInSwitch": true,      // Switch case düşmesini engeller
     "noUnusedLocals": true,                  // Kullanılmayan değişkenleri uyarır
     "noUnusedParameters": true,              // Kullanılmayan parametreleri uyarır
+    "strictPropertyInitialization": false,
 
     /* === Performans ve Modül Ayarları === */
     "moduleResolution": "node",              // Node.js benzeri modül çözümleme

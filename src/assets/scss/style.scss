@@ -1,80 +1,80 @@
+// 1️⃣ Angular Material core setup
+@use "themecolors/default_theme" as *;
+@use "themecolors/orange_theme" as *;
+@use "themecolors/aqua_theme" as *;
+@use "themecolors/purple_theme" as *;
+@use "themecolors/green_theme" as *;
+@use "themecolors/cyan_theme" as *;
 @use "@angular/material" as mat;
+
+// 2️⃣ Yardımcı dosyalar
+@use "variables" as *;
+@use "layouts/transitions" as *;
+@use "helpers/color" as *;
+@use "helpers/icon-size" as *;
+
+// 3️⃣ Tema dosyaları
+@use "themecolors/default_theme" as *;
+
+@use "fonts" as *;
+@use "overrides/materialoverrides" as *;
+@use "dark/dark" as *;
+@use "container" as *;
+@use "layouts/layouts" as *;
+@use "grid/grid" as *;
+@use "helpers/custom-flex" as *;
+@use "helpers/index" as *;
+
+// 8️⃣ Apps ve pages
+@use "apps/calendar" as *;
+@use "pages/dashboard" as *;
+@use "pages/auth" as *;
+@use "pages/landingpage" as *;
+
+// 9️⃣ Material bileşenleri
+@use "materials/snackbar" as *;
+@use "materials/tooltip" as *;
+@use "materials/datepicker" as *;
+@use "materials/intltelinput" as *;
+@use "materials/progressbar" as *;
+
+// 🔟 RTL theme
+@use "rtl/rtl" as *;
+
+// 4️⃣ Angular Material global core
 @include mat.core();
 
-@import "variables";
-@import "layouts/transitions";
-@import "helpers/color";
-@import "helpers/icon-size";
-
-//Theme colors
-
-@import "themecolors/default_theme";
+// 5️⃣ Varsayılan tema
 @include mat.all-component-themes($bluetheme);
 
+// 6️⃣ Tema varyasyonları
 .dark-theme {
   @include mat.all-component-colors($darkbluetheme);
 }
 
-// .dark-theme .aqua_theme {
-//   @include mat.all-component-colors($darkaquatheme);
-// }
-
 .orange_theme {
-  @import "themecolors/orange_theme";
   @include mat.all-component-colors($orangetheme);
 }
 
 .aqua_theme {
-  @import "themecolors/aqua_theme";
   @include mat.all-component-colors($aquatheme);
 }
 
 .purple_theme {
-  @import "themecolors/purple_theme";
   @include mat.all-component-colors($purpletheme);
 }
 
 .green_theme {
-  @import "themecolors/green_theme";
   @include mat.all-component-colors($greentheme);
 }
 
 .cyan_theme {
-  @import "themecolors/cyan_theme";
   @include mat.all-component-colors($cyantheme);
 }
 
-//container layout
-@import "fonts";
-@import "overrides/materialoverrides";
-@import "dark/dark";
-@import "container";
-@import "layouts/layouts";
-@import "grid/grid";
-@import "helpers/custom-flex";
-@import "helpers/index";
+// 7️⃣ Layout ve helpers
 
-// apps
-@import "apps/calendar";
-
-// pages
-@import "pages/dashboard";
-@import "pages/auth";
-@import "pages/landingpage";
-
-// Materials
-@import "materials/snackbar";
-@import "materials/tooltip";
-@import "materials/datepicker";
-@import "materials/intltelinput";
-@import "materials/progressbar";
-
-// RTL Theme
-@import "rtl/rtl";
-.organizations .mdc-button__label {
-  width: 100%;
-}
-
+// 💅 Custom global styles
 .detail-content {
   margin-top: 30px;
 }
@@ -85,17 +85,17 @@
 
 .border-passive {
   border: 3px solid #fc6b96 !important;
-  box-shadow: 0px 0px 10px 8px rgba(252, 107, 150, 0.231372549) !important;
+  box-shadow: 0 0 10px 8px rgba(252, 107, 150, 0.23) !important;
 }
 
 .border-active {
   border: 3px solid #53cf83 !important;
-  box-shadow: 0px 0px 10px 8px rgba(83, 207, 131, 0.231372549) !important;
+  box-shadow: 0 0 10px 8px rgba(83, 207, 131, 0.23) !important;
 }
 
 .border-pending {
   border: 3px solid #d7a81a !important;
-  box-shadow: 0px 0px 10px 8px rgba(215, 168, 26, 0.231372549) !important;
+  box-shadow: 0 0 10px 8px rgba(215, 168, 26, 0.23) !important;
 }
 
 .reponame.mat-mdc-menu-panel {
@@ -107,7 +107,7 @@
   justify-content: center;
   align-items: center;
   background-color: transparent;
-  border: 1px solid #666666;
+  border: 1px solid #666;
   border-radius: 4px;
   padding: 6px;
   cursor: pointer;
@@ -116,7 +116,7 @@
 
 .btn-clipboard:active,
 .btn-clipboard:hover {
-  border-color: #888888;
+  border-color: #888;
 }
 
 .btn-clipboard:active {

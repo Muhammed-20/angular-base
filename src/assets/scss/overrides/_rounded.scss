@@ -1,3 +1,5 @@
+@use "../variables" as *; // $dark-200 ve diğer değişkenler için
+@use "../helpers/color" as *;
 .rounded-sm {
   border-radius: 6px !important;
 }

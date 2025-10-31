@@ -1,3 +1,4 @@
+@use "../variables" as *;
 html .topbar {
   background-color: $toolbar;
   position: sticky;
@@ -60,4 +61,12 @@ html .topbar {
   &.mat-mdc-fab {
     background-color: transparent;
   }
+}
+
+.header-collpase {
+  position: absolute;
+  top: $header-height;
+  width: 100%;
+  left: 0;
+  box-shadow: var(--mat-sys-level2);
 }

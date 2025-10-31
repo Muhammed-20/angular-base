@@ -1,3 +1,4 @@
+@use "../variables" as *;
 .mat-drawer.sidebarNav {
   width: $sidenav-desktop;
   flex-shrink: 0;
@@ -91,7 +92,7 @@
         }
 
         &.mdc-list {
-          padding: 0 16px;
+          padding: 0 10px;
           width: $sidenav-desktop;
           .mdc-list-group__subheader {
             text-align: left;
@@ -149,7 +150,7 @@
 
 .sidebar-list {
   &.mdc-list {
-    padding: 0 16px;
+    padding: 0 10px;
     width: $sidenav-desktop;
     .mdc-list-group__subheader {
       margin: 0;
@@ -185,10 +186,10 @@
     }
 
     .menu-list-item {
-      border-radius: $border-radius;
-      height: 45px;
+      border-radius: 5px;
       padding: 11px 16px !important;
       margin-bottom: 4px;
+      height: 30px !important;
 
       &.twoline {
         height: 60px;

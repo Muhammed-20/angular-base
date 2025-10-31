@@ -1,3 +1,5 @@
+@use "../scss/variables" as *; // $darktextBody ve diğer değişkenler için
+@use "../scss/helpers/color" as *; // gerekirse renk fonksiyonları
 *,
 :after,
 :before {
@@ -25,10 +27,8 @@ html .mat-drawer-container {
 }
 
 .body-wrapper {
-  border-radius: 20px;
-  background: $body-bg;
-  margin: 0 15px 30px 0;
-  min-height: calc(100% - 102px);
+  background: #f4f7fb;
+  min-height: calc(100% - 50px);
 }
 
 @media (max-width: 1023px) {
@@ -50,8 +50,8 @@ html .mat-drawer-container {
 }
 
 .pageWrapper {
-  padding: 30px;
-  min-height: calc(100vh - 100px);
+  padding: 16px;
+  min-height: calc(100vh - 50px);
 
   margin: 0 auto;
   &.maxWidth {
